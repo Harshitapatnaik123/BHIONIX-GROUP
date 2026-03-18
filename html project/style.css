@@ -1,0 +1,110 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #f8f8f8;
+    color: #222;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+h1 {
+    font-size: 40px;
+    font-weight: 700;
+}
+
+h1 span {
+    color: #ff3b30;
+}
+
+.section {
+    margin: 50px 0;
+}
+
+/* Top layout */
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.small-grid {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Cards */
+.card {
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Overlay text */
+.overlay {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 15px;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+}
+
+/* Stats */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.stat-box {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+}
+
+.stat-box h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.stat-box p {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #777;
+}
+
+.highlight {
+    background: #ff3b30;
+    color: white;
+}
+
+/* Life section */
+.life-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.life-grid .card {
+    height: 200px;
+}
+
+.large {
+    grid-column: span 2;
+    height: 420px;
+}
